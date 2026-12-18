@@ -1,0 +1,6 @@
+{
+  "name": "GlamBook",
+  "description": "A bridal and makeup artist portfolio lookbook to capture, auto-sync, organize, and showcase looks to clients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

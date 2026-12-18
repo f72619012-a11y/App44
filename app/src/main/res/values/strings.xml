@@ -1,0 +1,105 @@
+<resources>
+    <string name="app_name">GlamBook</string>
+    <string name="default_studio_name">Bridal &amp; Beauty Studio</string>
+    <string name="studio_tagline">Bridal Makeup &amp; Styling Lookbook</string>
+
+    <!-- Navigation -->
+    <string name="nav_portfolio">Lookbook</string>
+    <string name="nav_client_mode">Client Mode</string>
+    <string name="nav_studio_sync">Sync &amp; Studio</string>
+
+    <!-- Categories -->
+    <string name="category_all">All</string>
+    <string name="category_bridal">Bridal</string>
+    <string name="category_reception">Reception</string>
+    <string name="category_holud">Holud &amp; Mehendi</string>
+    <string name="category_party">Party Glam</string>
+    <string name="category_hair_saree">Hair &amp; Draping</string>
+    <string name="category_favorites">Favorites</string>
+
+    <!-- Actions -->
+    <string name="action_capture_look">Capture Look</string>
+    <string name="action_import_gallery">Import Photos</string>
+    <string name="action_sync_now">Sync Folder</string>
+    <string name="action_connect_folder">Link Camera Folder</string>
+    <string name="action_change_folder">Change Folder</string>
+    <string name="action_disconnect_folder">Unlink Folder</string>
+    <string name="action_share_client">Share to Client</string>
+    <string name="action_save">Save Changes</string>
+    <string name="action_delete">Delete Look</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_back">Back</string>
+    <string name="action_exit_showcase">Exit Client Mode</string>
+    <string name="action_clear_search">Clear Search</string>
+    <string name="action_toggle_favorite">Toggle Favorite</string>
+    <string name="action_client_liked">Client Liked</string>
+
+    <!-- Home & Portfolio -->
+    <string name="search_looks_hint">Search bridal, party, or client notes…</string>
+    <string name="stats_total_looks">%1$d Looks</string>
+    <string name="stats_bridal_looks">%1$d Bridal</string>
+    <string name="stats_favorites">%1$d Favorites</string>
+    <string name="auto_sync_active_title">Auto-Sync Active</string>
+    <string name="auto_sync_active_desc">New photos from your linked folder appear here automatically.</string>
+    <string name="auto_sync_setup_title">Auto-Sync Camera Photos</string>
+    <string name="auto_sync_setup_desc">Link your camera folder once so new work photos appear automatically.</string>
+    <string name="sync_result_imported">Imported %1$d new look(s) automatically</string>
+    <string name="sync_result_up_to_date">Lookbook is up to date</string>
+    <string name="capture_success">New look saved to your portfolio!</string>
+    <string name="import_success">Added %1$d photo(s) to your lookbook</string>
+    <string name="capture_category_prompt">Choose category for this photo</string>
+
+    <!-- Empty states -->
+    <string name="empty_lookbook_title">Your Bridal Lookbook Awaits</string>
+    <string name="empty_lookbook_body">Take a photo right after finishing a bride or makeup look, or link your camera folder so every photo flows in automatically.</string>
+    <string name="empty_filter_title">No looks in this category yet</string>
+    <string name="empty_filter_body">Try another category or add a new photo to showcase here.</string>
+
+    <!-- Detail & Edit -->
+    <string name="detail_title_label">Look Title</string>
+    <string name="detail_title_placeholder">e.g. Classic Red Bridal Look</string>
+    <string name="detail_notes_label">Makeup &amp; Styling Notes</string>
+    <string name="detail_notes_placeholder">Foundation shade, eye look, hair &amp; draping details…</string>
+    <string name="detail_category_label">Look Category</string>
+    <string name="detail_client_visible">Show in Client Mode</string>
+    <string name="detail_client_visible_desc">Clients can browse this photo during showcase</string>
+    <string name="detail_delete_confirm_title">Remove this look?</string>
+    <string name="detail_delete_confirm_body">This removes the photo from GlamBook without affecting your phone gallery.</string>
+    <string name="detail_saved_toast">Look details updated</string>
+    <string name="source_camera">Captured in Studio</string>
+    <string name="source_auto_sync">Auto-Synced</string>
+    <string name="source_gallery">Imported from Gallery</string>
+
+    <!-- Client Showcase Mode -->
+    <string name="showcase_header_title">Portfolio Showcase</string>
+    <string name="showcase_header_subtitle">Swipe through our signature bridal &amp; beauty looks</string>
+    <string name="showcase_shortlist_count">%1$d Liked by Client</string>
+    <string name="showcase_shortlist_filter">Client Picks</string>
+    <string name="showcase_empty_title">No Showcase Photos Ready</string>
+    <string name="showcase_empty_body">Capture or import looks first, then open Client Mode to present your work cleanly.</string>
+    <string name="showcase_pin_prompt_title">Enter Studio PIN to Exit</string>
+    <string name="showcase_pin_prompt_hint">4-digit Studio PIN</string>
+    <string name="showcase_pin_wrong">Incorrect PIN. Please try again.</string>
+
+    <!-- Studio & Sync Settings -->
+    <string name="settings_title">Studio &amp; Auto-Sync</string>
+    <string name="settings_studio_section">Studio Profile</string>
+    <string name="settings_studio_name_label">Parlour / Artist Name</string>
+    <string name="settings_language_label">App Language</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_bn">বাংলা (Bangla)</string>
+    <string name="settings_sync_section">Automatic Photo Sync</string>
+    <string name="settings_folder_connected">Linked Folder: %1$s</string>
+    <string name="settings_folder_none">No folder linked yet</string>
+    <string name="settings_auto_sync_toggle">Sync automatically on app open</string>
+    <string name="settings_auto_sync_toggle_desc">Checks your linked folder whenever you open GlamBook</string>
+    <string name="settings_default_category">Default Capture Category</string>
+    <string name="settings_showcase_section">Client Mode Protection</string>
+    <string name="settings_pin_toggle">Require PIN to exit Client Mode</string>
+    <string name="settings_pin_toggle_desc">Keeps clients inside the portfolio when holding your phone</string>
+    <string name="settings_pin_label">4-Digit Exit PIN</string>
+    <string name="settings_last_synced">Last synced: %1$s</string>
+    <string name="settings_never_synced">Not synced yet</string>
+    <string name="share_chooser_title">Share Look Photo</string>
+</resources>

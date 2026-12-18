@@ -1,0 +1,105 @@
+<resources>
+    <string name="app_name">GlamBook</string>
+    <string name="default_studio_name">ব্রাইডাল ও বিউটি স্টুডিও</string>
+    <string name="studio_tagline">বউ সাজ ও মেকআপ পোর্টফোলিও</string>
+
+    <!-- Navigation -->
+    <string name="nav_portfolio">লুকবুক</string>
+    <string name="nav_client_mode">ক্লায়েন্ট মোড</string>
+    <string name="nav_studio_sync">সিঙ্ক ও স্টুডিও</string>
+
+    <!-- Categories -->
+    <string name="category_all">সব</string>
+    <string name="category_bridal">বউ সাজ</string>
+    <string name="category_reception">রিসেপশন</string>
+    <string name="category_holud">হলুদ ও মেহেদি</string>
+    <string name="category_party">পার্টি গ্ল্যাম</string>
+    <string name="category_hair_saree">চুল ও শাড়ি</string>
+    <string name="category_favorites">পছন্দের</string>
+
+    <!-- Actions -->
+    <string name="action_capture_look">ছবি তুলুন</string>
+    <string name="action_import_gallery">গ্যালারি থেকে আনুন</string>
+    <string name="action_sync_now">ফোল্ডার সিঙ্ক</string>
+    <string name="action_connect_folder">ক্যামেরা ফোল্ডার যোগ করুন</string>
+    <string name="action_change_folder">ফোল্ডার বদলান</string>
+    <string name="action_disconnect_folder">ফোল্ডার সরান</string>
+    <string name="action_share_client">ক্লায়েন্টকে পাঠান</string>
+    <string name="action_save">সেভ করুন</string>
+    <string name="action_delete">ছবি মুছুন</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_confirm">নিশ্চিত করুন</string>
+    <string name="action_back">ফিরে যান</string>
+    <string name="action_exit_showcase">ক্লায়েন্ট মোড বন্ধ</string>
+    <string name="action_clear_search">সার্চ মুছুন</string>
+    <string name="action_toggle_favorite">পছন্দ</string>
+    <string name="action_client_liked">ক্লায়েন্ট পছন্দ করেছে</string>
+
+    <!-- Home & Portfolio -->
+    <string name="search_looks_hint">বউ সাজ, পার্টি বা নোট খুঁজুন…</string>
+    <string name="stats_total_looks">%1$dটি ছবি</string>
+    <string name="stats_bridal_looks">%1$dটি বউ সাজ</string>
+    <string name="stats_favorites">%1$dটি পছন্দের</string>
+    <string name="auto_sync_active_title">অটো-সিঙ্ক চালু আছে</string>
+    <string name="auto_sync_active_desc">আপনার ক্যামেরা ফোল্ডারের নতুন ছবি স্বয়ংক্রিয়ভাবে এখানে চলে আসবে।</string>
+    <string name="auto_sync_setup_title">অটো-সিঙ্ক চালু করুন</string>
+    <string name="auto_sync_setup_desc">ক্যামেরা ফোল্ডার একবার যোগ করলে নতুন কাজের ছবি নিজে থেকেই অ্যাপে চলে আসবে।</string>
+    <string name="sync_result_imported">%1$dটি নতুন ছবি অটো-সিঙ্ক হয়েছে</string>
+    <string name="sync_result_up_to_date">সব ছবি আপডেট আছে</string>
+    <string name="capture_success">নতুন কাজের ছবি পোর্টফোলিওতে সেভ হয়েছে!</string>
+    <string name="import_success">%1$dটি ছবি লুকবুকে যোগ হয়েছে</string>
+    <string name="capture_category_prompt">এই ছবির ধরন বেছে নিন</string>
+
+    <!-- Empty states -->
+    <string name="empty_lookbook_title">আপনার কাজের পোর্টফোলিও তৈরি করুন</string>
+    <string name="empty_lookbook_body">কাজ শেষ করে সাথে সাথে ছবি তুলুন অথবা ক্যামেরা ফোল্ডার যোগ করুন যেন সব ছবি নিজে থেকেই অ্যাপে চলে আসে।</string>
+    <string name="empty_filter_title">এই ক্যাটাগরিতে কোনো ছবি নেই</string>
+    <string name="empty_filter_body">অন্য ক্যাটাগরি দেখুন অথবা নতুন ছবি যোগ করুন।</string>
+
+    <!-- Detail & Edit -->
+    <string name="detail_title_label">কাজের শিরোনাম</string>
+    <string name="detail_title_placeholder">যেমন: ক্লাসিক লাল বউ সাজ</string>
+    <string name="detail_notes_label">মেকআপ ও সাজের নোট</string>
+    <string name="detail_notes_placeholder">বেস, আই মেকআপ, শাড়ি ও চুলের বিবরণ…</string>
+    <string name="detail_category_label">কাজের ধরন</string>
+    <string name="detail_client_visible">ক্লায়েন্ট মোডে দেখান</string>
+    <string name="detail_client_visible_desc">ক্লায়েন্টকে পোর্টফোলিও দেখানোর সময় এই ছবি দেখাবে</string>
+    <string name="detail_delete_confirm_title">লুকবুক থেকে সরাবেন?</string>
+    <string name="detail_delete_confirm_body">এটি শুধু GlamBook থেকে সরবে, ফোনের গ্যালারিতে থাকবে।</string>
+    <string name="detail_saved_toast">তথ্য সেভ হয়েছে</string>
+    <string name="source_camera">স্টুডিও ক্যামেরা</string>
+    <string name="source_auto_sync">অটো-সিঙ্কড</string>
+    <string name="source_gallery">গ্যালারি থেকে</string>
+
+    <!-- Client Showcase Mode -->
+    <string name="showcase_header_title">কাজের পোর্টফোলিও</string>
+    <string name="showcase_header_subtitle">আমাদের সেরা বউ সাজ ও মেকআপ কালেকশন দেখুন</string>
+    <string name="showcase_shortlist_count">ক্লায়েন্ট পছন্দ: %1$d</string>
+    <string name="showcase_shortlist_filter">ক্লায়েন্টের পছন্দ</string>
+    <string name="showcase_empty_title">দেখানোর জন্য কোনো ছবি নেই</string>
+    <string name="showcase_empty_body">প্রথমে কিছু কাজের ছবি তুলুন বা গ্যালারি থেকে আনুন, তারপর ক্লায়েন্টকে দেখান।</string>
+    <string name="showcase_pin_prompt_title">বের হতে স্টুডিও পিন দিন</string>
+    <string name="showcase_pin_prompt_hint">৪ সংখ্যার পিন</string>
+    <string name="showcase_pin_wrong">ভুল পিন। আবার চেষ্টা করুন।</string>
+
+    <!-- Studio & Sync Settings -->
+    <string name="settings_title">স্টুডিও ও অটো-সিঙ্ক</string>
+    <string name="settings_studio_section">স্টুডিও পরিচিতি</string>
+    <string name="settings_studio_name_label">পার্লার / শিল্পীর নাম</string>
+    <string name="settings_language_label">অ্যাপের ভাষা</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_bn">বাংলা (Bangla)</string>
+    <string name="settings_sync_section">স্বয়ংক্রিয় ছবি সিঙ্ক</string>
+    <string name="settings_folder_connected">যুক্ত ফোল্ডার: %1$s</string>
+    <string name="settings_folder_none">এখনো কোনো ফোল্ডার যুক্ত নেই</string>
+    <string name="settings_auto_sync_toggle">অ্যাপ খুললেই অটো-সিঙ্ক</string>
+    <string name="settings_auto_sync_toggle_desc">অ্যাপ চালু করলেই ফোল্ডার থেকে নতুন ছবি আনবে</string>
+    <string name="settings_default_category">ডিফল্ট ছবির ধরন</string>
+    <string name="settings_showcase_section">ক্লায়েন্ট মোড সুরক্ষা</string>
+    <string name="settings_pin_toggle">ক্লায়েন্ট মোড থেকে বের হতে পিন চাইবে</string>
+    <string name="settings_pin_toggle_desc">ফোন ক্লায়েন্টের হাতে থাকলে অন্য অংশে যেতে বাধা দেবে</string>
+    <string name="settings_pin_label">৪ সংখ্যার পিন</string>
+    <string name="settings_last_synced">সর্বশেষ সিঙ্ক: %1$s</string>
+    <string name="settings_never_synced">এখনো সিঙ্ক হয়নি</string>
+    <string name="share_chooser_title">ক্লায়েন্টকে ছবি পাঠান</string>
+</resources>
